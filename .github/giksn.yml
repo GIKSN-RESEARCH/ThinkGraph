@@ -1,0 +1,13 @@
+version: 1
+dry_run: false
+profile: rust
+areas:
+  core: [crates/core/**]
+  macros: [crates/macros/**]
+  graph: [crates/graph/**]
+  checkpoint: [crates/checkpoint/**]
+  agent: [crates/agent/**]
+  server: [crates/server/**]
+  trace: [crates/trace/**]
+  spec: [spec/**]
+  go: [go/**]
