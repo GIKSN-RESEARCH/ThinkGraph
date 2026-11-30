@@ -2,7 +2,7 @@
 
 A durable agent framework in Rust, with Go to follow. Built in public as part of [Open Build AI](https://www.giksn.com) by GIKSN Research.
 
-> **Status: research phase.** There is no working framework yet. This repository holds the research, the designs and the plan. Code lands as each design is accepted through an RFC.
+> **Status: research phase.** There is no working framework yet. This repository holds the research, the designs and the plan. Code lands as each design is accepted through an RFP.
 
 ThinkGraph is for agents that run for minutes or hours, call tools, wait for a person to approve something and survive a crash without losing their place. The agent's work runs as a graph: every step is a node, every node is checkpointed, and a run can stop and pick up again exactly where it left off, even on another machine.
 
@@ -18,7 +18,7 @@ ThinkGraph is for agents that run for minutes or hours, call tools, wait for a p
 
 ## A sketch of the planned API
 
-This is a design sketch from [RFC 0001](rfcs/0001-framework-architecture.md), not working code. It will change as the RFCs are reviewed.
+This is a design sketch from [RFP 0001](rfps/0001-framework-architecture.md), not working code. It will change as the RFPs are reviewed.
 
 ```rust
 /// Search the web and return the top results.
@@ -42,7 +42,7 @@ The `#[tool]` macro will generate the tool's name, description and JSON schema f
 | Path | Contents |
 | --- | --- |
 | `research/` | Research notes and experiments |
-| `rfcs/` | Design proposals and decisions |
+| `rfps/` | Design proposals and decisions |
 | `crates/` | The framework, one crate per concern. Empty until designs are accepted |
 | `spec/` | The planned language-neutral spec and conformance fixtures |
 | `go/` | The planned Go implementation |

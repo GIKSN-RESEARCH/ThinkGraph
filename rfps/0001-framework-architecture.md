@@ -1,4 +1,4 @@
-# RFC 0001: Framework architecture
+# RFP 0001: Framework architecture
 
 - Status: Draft
 - Author: @SiddharthManjul
@@ -64,7 +64,7 @@ The HTTP API will expose assistants, threads, runs and streams. An OpenAPI docum
 
 ### Checkpoint schema versioning
 
-Every checkpoint record will contain a schema version. Readers will reject unsupported versions explicitly. A research note and follow-up RFC will define migrations and compatibility guarantees before a persistent format is accepted.
+Every checkpoint record will contain a schema version. Readers will reject unsupported versions explicitly. A research note and follow-up RFP will define migrations and compatibility guarantees before a persistent format is accepted.
 
 ### Go plan
 
@@ -72,7 +72,7 @@ The Go implementation will follow the schemas and behavior in `spec/`. Both impl
 
 ## Alternatives
 
-The research phase will compare reducer designs, schema-generation choices and checkpoint formats. Those notes will inform follow-up RFCs rather than fix those choices here without measurements.
+The research phase will compare reducer designs, schema-generation choices and checkpoint formats. Those notes will inform follow-up RFPs rather than fix those choices here without measurements.
 
 ## How it will be verified
 
