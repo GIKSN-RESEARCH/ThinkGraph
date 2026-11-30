@@ -10,7 +10,7 @@ Every rule here is either checked automatically on your pull request or owned by
 | --- | --- | --- | --- |
 | Research note | `research/notes/` | An issue using the research note form | It answers its question, every claim is sourced, and it is approved |
 | Experiment | `research/experiments/` | An issue using the experiment form | Someone else could rerun it from what is in the folder. Negative results are merged too |
-| RFC (design) | `rfcs/` | An issue using the RFC form, then a pull request adding the RFC | The comment period has closed and the decision is written at the top |
+| RFP (design) | `rfps/` | An issue using the RFP form, then a pull request adding the RFP | The comment period has closed and the decision is written at the top |
 | Code | `crates/` | An issue | All checks pass and a code owner has approved it |
 
 ## The workflow
@@ -37,7 +37,7 @@ A claim lasts while you are active. After 7 days with no comment or linked pull 
 
 - **Link the issue in the description**, for example `Closes #12`. The issue must be assigned to you.
 - **Fill in every section of the template.** "How it was tested" is required.
-- **Title:** Conventional Commits: `feat:`, `fix:`, `docs:`, `research:`, `rfc:`, `test:`, `refactor:`, `perf:` or `chore:`, followed by a short summary. We squash-merge, so the title becomes the commit message and the changelog line.
+- **Title:** Conventional Commits: `feat:`, `fix:`, `docs:`, `research:`, `rfp:`, `test:`, `refactor:`, `perf:` or `chore:`, followed by a short summary. We squash-merge, so the title becomes the commit message and the changelog line.
 - **Sign off every commit** (see Sign-off below).
 - **Keep it to one change.** Unrelated fixes go in their own pull request.
 - **Mark it ready.** Open it as a draft while you work, then mark it ready for review. Review-time targets start when it is ready.
@@ -52,14 +52,14 @@ Reply to review comments, push fixes as new commits (don't force-push during rev
 
 If you go 14 days without responding to a review, a maintainer may close the pull request. You can reopen it when you're back.
 
-## RFCs
+## RFPs
 
-1. Open an issue with the RFC form to check the idea is wanted.
-2. Copy `rfcs/0000-template.md` to `rfcs/NNNN-short-title.md`, using the next free number, and open a pull request. Status: `Draft`.
+1. Open an issue with the RFP form to check the idea is wanted.
+2. Copy `rfps/0000-template.md` to `rfps/NNNN-short-title.md`, using the next free number, and open a pull request. Status: `Draft`.
 3. When you say it is ready, a maintainer sets the status to `Final comment period` and announces it. Comments stay open for 7 days.
-4. A maintainer sets `Accepted` or `Rejected`, fills in the `Decision` line with the reason and merges it either way. Rejected RFCs are kept on purpose.
+4. A maintainer sets `Accepted` or `Rejected`, fills in the `Decision` line with the reason and merges it either way. Rejected RFPs are kept on purpose.
 
-Anything that changes a public API, a file format or the architecture needs an accepted RFC before code.
+Anything that changes a public API, a file format or the architecture needs an accepted RFP before code.
 
 ## Research standards
 
@@ -115,7 +115,7 @@ Unless you explicitly state otherwise, any contribution you intentionally submit
 | Builds on the minimum supported Rust version | `msrv` check (required) |
 | Dependency licences, advisories and sources | `deny` check (required) |
 | Unsafe code only where allowed, always documented | `unsafe-scope` check and the `undocumented_unsafe_blocks` lint (required) |
-| Research note, experiment and RFC format | `research` check (required) |
+| Research note, experiment and RFP format | `research` check (required) |
 | Code owner approval | Branch ruleset and CODEOWNERS |
 | No direct or force pushes to `main` | Branch ruleset, no exceptions |
 | Claim rules and expiry | `/claim` bot and the daily stale-claim sweep |
@@ -124,4 +124,4 @@ Unless you explicitly state otherwise, any contribution you intentionally submit
 
 ## Talking
 
-Use GitHub Discussions for questions and design conversation. Decisions are made and recorded on GitHub: in issues, RFCs and pull requests.
+Use GitHub Discussions for questions and design conversation. Decisions are made and recorded on GitHub: in issues, RFPs and pull requests.
