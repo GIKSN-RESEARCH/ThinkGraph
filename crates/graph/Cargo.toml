@@ -3,6 +3,7 @@ name = "giksn-agents-graph"
 description = "Graph runtime: nodes, edges, branches, fan-out, supersteps, interrupts and subgraphs. Planned."
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 license.workspace = true
 repository.workspace = true
 publish.workspace = true
