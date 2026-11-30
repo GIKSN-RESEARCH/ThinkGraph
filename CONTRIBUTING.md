@@ -7,7 +7,7 @@ ThinkGraph is in the research phase. The crates are scaffolds. A working graph r
 | Path | Purpose |
 | --- | --- |
 | `research/` | Notes, reproducible experiments and hardware guidance |
-| `rfcs/` | Designs and recorded decisions |
+| `rfps/` | Designs and recorded decisions |
 | `crates/` | Rust workspace scaffolds |
 | `docs/ROADMAP.md` | Planned work |
 
@@ -22,6 +22,6 @@ cargo +1.85.0 test --workspace --locked
 cargo deny check
 ```
 
-Unsafe code is forbidden in every crate. New dependencies need a reason in the pull request. Research notes and experiments use the committed templates. A maintainer handles assignments and RFC decisions until command automation ships.
+Unsafe code is forbidden in every crate. New dependencies need a reason in the pull request. Research notes and experiments use the committed templates. A maintainer handles assignments and RFP decisions until command automation ships.
 
 Governance callers pin a central commit. Metadata and label writers default to dry run. Required status settings and rulesets still need the Phase 1 maintainer rollout.

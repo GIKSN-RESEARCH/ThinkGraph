@@ -1,4 +1,4 @@
-# RFC NNNN: Title
+# RFP NNNN: Title
 
 - Status: Draft | Final comment period | Accepted | Rejected
 - Author:

@@ -20,7 +20,7 @@ jobs:
             fix
             docs
             research
-            rfc
+            rfp
             test
             refactor
             perf
