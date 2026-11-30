@@ -24,4 +24,4 @@ cargo deny check
 
 Unsafe code is forbidden in every crate. New dependencies need a reason in the pull request. Research notes and experiments use the committed templates. A maintainer handles assignments and RFP decisions until command automation ships.
 
-Governance callers pin a central commit. Metadata and label writers default to dry run. Required status settings and rulesets still need the Phase 1 maintainer rollout.
+Governance callers pin a central commit. A bot updates PR guidance and syncs label definitions. Manual label runs preview by default. During solo maintenance, PRs enter the squash queue after the required checks pass and review threads are resolved.
