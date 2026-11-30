@@ -1,4 +1,5 @@
 version: 1
+dry_run: false
 profile: rust
 areas:
   core: [crates/core/**]
